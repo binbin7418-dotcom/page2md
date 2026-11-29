@@ -2,7 +2,7 @@
 
 Paste a URL, get the page's real content back as clean Markdown. No login, no clutter — the article, not the navigation bars.
 
-By [NewKwLab](https://api.newkwlab.com), the makers of [newkwlab-ai-site-check](https://github.com/binbin7418-dotcom/newkwlab-ai-site-check).
+By [NewKwLab](https://api.newkwlab.com?utm_source=github&utm_medium=referral&utm_campaign=20261129-page2md), the makers of [newkwlab-ai-site-check](https://github.com/binbin7418-dotcom/newkwlab-ai-site-check).
 
 ## What it does
 
@@ -12,7 +12,7 @@ Typical uses: feeding articles into LLM workflows, archiving reading material, m
 
 ## Use the hosted API instead
 
-Don't want to run anything? The same conversion is a hosted API by NewKwLab — **Page2MD**, listed on RapidAPI and api.market, and included in the [NewKwLab API bundle](https://api.newkwlab.com/bundle) (one key, a pool of small tools, credits that never expire). Batch endpoints included: convert a list of URLs in one call.
+Don't want to run anything? The same conversion is a hosted API by NewKwLab — **Page2MD**, listed on RapidAPI and api.market, and included in the [NewKwLab API bundle](https://api.newkwlab.com/bundle?utm_source=github&utm_medium=referral&utm_campaign=20261129-page2md) (one key, a pool of small tools, credits that never expire). Batch endpoints included: convert a list of URLs in one call.
 
 ## Run it locally
 
@@ -37,4 +37,4 @@ Trying it on a page that breaks? Open an issue with the failing URL and the tech
 ## More from NewKwLab
 
 - [newkwlab-ai-site-check](https://github.com/binbin7418-dotcom/newkwlab-ai-site-check) — is your website visible to AI? A free checker for robots.txt, llms.txt, sitemap and raw-HTML readiness.
-- [api.newkwlab.com](https://api.newkwlab.com) — small tools, finished results: APIs for email checks, PDF generation, flight data and more.
+- [api.newkwlab.com](https://api.newkwlab.com?utm_source=github&utm_medium=referral&utm_campaign=20261129-page2md) — small tools, finished results: APIs for email checks, PDF generation, flight data and more.
