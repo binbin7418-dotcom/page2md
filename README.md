@@ -38,3 +38,11 @@ Trying it on a page that breaks? Open an issue with the failing URL and the tech
 
 - [newkwlab-ai-site-check](https://github.com/binbin7418-dotcom/newkwlab-ai-site-check) — is your website visible to AI? A free checker for robots.txt, llms.txt, sitemap and raw-HTML readiness.
 - [api.newkwlab.com](https://api.newkwlab.com?utm_source=github&utm_medium=referral&utm_campaign=20261129-page2md) — small tools, finished results: APIs for email checks, PDF generation, flight data and more.
+
+
+## NewKwLab core pages
+
+- [Page2MD — Firecrawl alternative](https://newkwlab.com/page2md/firecrawl-alternative/)
+- [EmailCheck — email validation API](https://email.newkwlab.com/)
+- [TranslateMatrix — translation API](https://translate.newkwlab.com/)
+- [Tool Tasting — tested SaaS alternatives](https://dir.newkwlab.com/)
