@@ -1,0 +1,17 @@
+name: pages-api-check
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'pages-api/**'
+      - '.github/workflows/pages-api-check.yml'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --check 'pages-api/functions/[[path]].js'
+      - run: node pages-api/test.mjs
