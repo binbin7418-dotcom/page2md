@@ -1,0 +1,1 @@
+Page2MD API is served by Pages Functions; see ../README.md.
